@@ -8,7 +8,7 @@
   <p align="middle">
 ͜  ͝  ‎ ‎   “ ‎ ‎  <b>i pray we get reunited again in the end!</b>  ,, ‎ ‎ ‎ ‎  ྀི◟‿  ‎ ‎ ‎    𓏴
 <p align="middle">
- <img width="498" height="373" alt="tenor" src="https://github.com/user-attachments/assets/4e85ae0c-67db-40bc-9165-41e9c42c13e0" />
+<img width="498" height="373" alt="tenor" src="https://github.com/user-attachments/assets/4e85ae0c-67db-40bc-9165-41e9c42c13e0" />
 
 
 
